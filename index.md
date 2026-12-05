@@ -11,7 +11,7 @@ title: MiBRA
 - Listen to audiobooks in MP3, M4B, M4A and AAC, also packed in ZIP archives.
 - No accounts, no ads, no tracking. Your library stays on your device.
 
-[Privacy Policy](privacy)
+[Privacy Policy](privacy.md)
 
 ## Support
 
