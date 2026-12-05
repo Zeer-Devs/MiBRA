@@ -36,4 +36,4 @@ If this policy changes, the new version will be published on this page.
 
 zeer.devs+mibra@gmail.com
 
-[Back to MiBRA](./)
+[Back to MiBRA](index.md)
