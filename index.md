@@ -2,7 +2,9 @@
 title: MiBRA
 ---
 
-# ![MiBRA](MibraIcon.png) MiBRA
+![MiBRA](MibraIcon.png) 
+
+# MiBRA
 
 **Minimalist Book Reading Application** — a quiet place for your own books, comics and audiobooks.
 
